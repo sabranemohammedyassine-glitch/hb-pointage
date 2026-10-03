@@ -1,0 +1,103 @@
+# Demo environment (SDD §10.3): one VPS, HTTPS through Caddy, images from GHCR.
+# Deployed by .github/workflows/deploy-demo.yml; see the README "Demo environment".
+# Required in infra/demo/.env on the server: IMAGE_PREFIX, TAG, DEMO_DOMAIN, ACME_EMAIL,
+# POSTGRES_PASSWORD, APP_DB_PASSWORD, JWT_SECRET.
+name: pointage-demo
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pointage
+      POSTGRES_USER: pointage
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      APP_DB_USER: pointage_app
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./10-app-role.sh:/docker-entrypoint-initdb.d/10-app-role.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pointage -d pointage"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    image: ${IMAGE_PREFIX:?}/pointage-api:${TAG:-latest}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment: &api-env
+      ENV: demo
+      DATABASE_URL: postgresql+psycopg://pointage_app:${APP_DB_PASSWORD}@db:5432/pointage
+      MIGRATIONS_DATABASE_URL: postgresql+psycopg://pointage:${POSTGRES_PASSWORD}@db:5432/pointage
+      JWT_SECRET: ${JWT_SECRET:?}
+      CORS_ORIGINS: '["https://${DEMO_DOMAIN}"]'
+      DEFAULT_TZ: Africa/Casablanca
+      SEED_PASSWORD: ${SEED_PASSWORD:-ChangeMe123!}
+      SEED_PIN: ${SEED_PIN:-123456}
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health')\""]
+      interval: 10s
+      timeout: 3s
+      retries: 30
+
+  worker:
+    image: ${IMAGE_PREFIX:?}/pointage-api:${TAG:-latest}
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy  # migrations have run
+    environment: *api-env
+    command: ["python", "-m", "app.jobs.runner"]
+
+  web:
+    image: ${IMAGE_PREFIX:?}/pointage-web:${TAG:-latest}
+    restart: unless-stopped
+
+  # DE-JOB-05 / NFR-REL-03: daily pg_dump at 03:00, kept 30 days (restore: see
+  # docs/TECHNICAL.md, "Backups and restore").
+  backup:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TZ: Africa/Casablanca
+      PGHOST: db
+      PGUSER: pointage
+      PGDATABASE: pointage
+      PGPASSWORD: ${POSTGRES_PASSWORD:?}
+      BACKUP_AT: "03:00"
+      KEEP_DAYS: "30"
+    volumes:
+      - ./backup.sh:/backup/backup.sh:ro
+      - ./restore.sh:/backup/restore.sh:ro
+      - backups:/backups
+    command: ["sh", "/backup/backup.sh"]
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - api
+      - web
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DEMO_DOMAIN: ${DEMO_DOMAIN:?}
+      ACME_EMAIL: ${ACME_EMAIL:?}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  db-data:
+  backups:
+  caddy-data:
+  caddy-config:

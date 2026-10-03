@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French is the default language (FR-MOB-09, NFR-USA-04). -->
+<resources>
+    <string name="app_name">Pointage</string>
+    <string name="company">H-B PREMIUM COPRO</string>
+
+    <string name="login_title">Connexion</string>
+    <string name="login_identifier">Identifiant (matricule)</string>
+    <string name="login_pin">Code PIN</string>
+    <string name="login_submit">Se connecter</string>
+    <string name="logout">Se déconnecter</string>
+
+    <string name="home_hello">Bonjour %1$s</string>
+    <string name="home_today">Aujourd\'hui, %1$s</string>
+    <string name="home_site">Site</string>
+    <string name="home_no_site">Aucune affectation aujourd\'hui</string>
+    <string name="home_temporary">Affectation temporaire</string>
+    <string name="home_radius">Zone de pointage : %1$d m</string>
+    <string name="home_last_punch">Dernier pointage : %1$s à %2$s</string>
+    <string name="refresh">Actualiser</string>
+
+    <string name="status_NOT_PUNCHED">Non pointé</string>
+    <string name="status_PRESENT">Présent</string>
+    <string name="status_EXITED">Sorti</string>
+    <string name="status_ANOMALY">Anomalie</string>
+
+    <string name="punch_in">Pointer l\'entrée</string>
+    <string name="punch_out">Pointer la sortie</string>
+    <string name="punch_type_IN">Entrée</string>
+    <string name="punch_type_OUT">Sortie</string>
+    <string name="punch_locating">Localisation en cours…</string>
+    <string name="punch_sending">Envoi du pointage…</string>
+    <string name="punch_accepted">%1$s enregistrée à %2$s — %3$s (%4$s)</string>
+    <string name="punch_accepted_anomaly">%1$s enregistrée avec anomalie : %2$s</string>
+    <string name="punch_duplicate">Ce pointage était déjà enregistré.</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="distance_unknown">distance inconnue</string>
+
+    <string name="permission_title">Localisation nécessaire</string>
+    <string name="permission_rationale">La position est lue uniquement au moment où vous pointez, pour vérifier que vous êtes sur votre site. Elle n\'est jamais suivie en dehors de ces moments.</string>
+    <string name="permission_grant">Autoriser</string>
+    <string name="permission_denied">Sans la localisation, le pointage sera signalé comme « GPS indisponible ».</string>
+
+    <string name="anomaly_OUT_OF_ZONE">hors zone</string>
+    <string name="anomaly_GPS_UNAVAILABLE">GPS indisponible</string>
+    <string name="anomaly_GPS_INACCURATE">GPS imprécis</string>
+    <string name="anomaly_MOCK_LOCATION">position simulée</string>
+
+    <string name="error_invalid_credentials">Identifiant ou PIN incorrect.</string>
+    <string name="error_inactive">Votre compte est désactivé. Contactez les RH.</string>
+    <string name="error_too_many">Trop de tentatives. Réessayez dans quelques minutes.</string>
+    <string name="error_no_assignment">Pointage refusé : aucune affectation de site aujourd\'hui.</string>
+    <string name="error_session_expired">Session expirée. Veuillez vous reconnecter.</string>
+    <string name="error_network">Serveur injoignable. Vérifiez votre connexion.</string>
+    <string name="error_generic">Erreur : %1$s</string>
+    <string name="cancel">Annuler</string>
+    <string name="tab_home">Accueil</string>
+    <string name="tab_history">Historique</string>
+    <string name="tab_schedule">Planning</string>
+
+    <string name="home_offline">Hors ligne : informations enregistrées sur le téléphone.</string>
+    <plurals name="home_pending_sync">
+        <item quantity="one">%1$d pointage en attente de synchronisation</item>
+        <item quantity="other">%1$d pointages en attente de synchronisation</item>
+    </plurals>
+    <string name="home_auto_exit_on">Sortie automatique active : votre départ du site sera détecté.</string>
+    <string name="home_day_anomalies">Anomalies du jour : %1$s</string>
+    <string name="home_schedule">Horaire prévu</string>
+    <string name="punch_queued">%1$s enregistrée hors ligne. Elle sera envoyée dès le retour du réseau.</string>
+
+    <string name="precheck_title">Pointage probablement refusé</string>
+    <string name="precheck_out_of_zone">Vous êtes à %1$d m de %2$s, en dehors de la zone de pointage.</string>
+    <string name="precheck_gps_inaccurate">La position GPS n\'est pas assez précise pour pointer.</string>
+    <string name="precheck_gps_unavailable">Aucune position GPS n\'a pu être obtenue.</string>
+    <string name="precheck_send_anyway">Pointer quand même</string>
+
+    <string name="schedule_title">Mon planning</string>
+    <string name="schedule_hours">%1$s – %2$s</string>
+    <string name="schedule_with_break">%1$s (pause %2$d min)</string>
+    <string name="schedule_holiday">Jour férié %1$s</string>
+    <string name="schedule_excused">Absence</string>
+    <string name="schedule_rest">Repos</string>
+    <string name="schedule_none">Aucun horaire</string>
+
+    <string name="history_title">Mes pointages (7 jours)</string>
+    <string name="history_empty">Aucun pointage ces 7 derniers jours.</string>
+    <string name="history_accepted">Accepté</string>
+    <string name="history_with_anomaly">Avec anomalie</string>
+    <string name="history_pending">En attente d\'envoi</string>
+    <string name="history_refused">Refusé</string>
+    <string name="history_offline">Hors ligne</string>
+
+    <string name="source_MANUAL">Manuel</string>
+    <string name="source_AUTO_GEOFENCE">Sortie automatique</string>
+    <string name="source_AUTO_SAFETY_CLOSE">Clôture automatique</string>
+    <string name="source_HR_CORRECTION">Correction RH</string>
+
+    <string name="anomaly_CLOCK_DRIFT">heure du téléphone décalée</string>
+    <string name="anomaly_OFFLINE_LATE_SYNC">envoyé trop tard</string>
+    <string name="anomaly_AUTO_EXIT_UNCERTAIN">sortie automatique incertaine</string>
+    <string name="anomaly_UNCLOSED">journée non clôturée</string>
+    <string name="anomaly_MISSING_IN">entrée manquante</string>
+    <string name="anomaly_MISSING_OUT">sortie manquante</string>
+    <string name="anomaly_INCOHERENT_SEQUENCE">séquence incohérente</string>
+    <string name="anomaly_NO_SCHEDULE">pas d\'horaire prévu</string>
+
+    <string name="refused_OUT_OF_ZONE">Pointage refusé : vous êtes en dehors de la zone du site.</string>
+    <string name="refused_GPS_UNAVAILABLE">Pointage refusé : position GPS indisponible.</string>
+    <string name="refused_GPS_INACCURATE">Pointage refusé : position GPS trop imprécise.</string>
+    <string name="refused_other">Pointage refusé (%1$s).</string>
+
+    <string name="consent_title">Protection de vos données</string>
+    <string name="consent_intro">Cette application enregistre vos heures d\'arrivée et de départ pour H-B PREMIUM COPRO.</string>
+    <string name="consent_what">Ce qui est enregistré</string>
+    <string name="consent_what_text">À chaque pointage : l\'heure, votre position GPS et sa précision, le site, et l\'identifiant du téléphone.</string>
+    <string name="consent_when">Quand la position est lue</string>
+    <string name="consent_when_text">Uniquement quand vous pointez, et, si la sortie automatique est activée, pendant quelques minutes quand le téléphone détecte que vous quittez le site. Vous n\'êtes jamais suivi en dehors de ces moments.</string>
+    <string name="consent_rights">Vos droits</string>
+    <string name="consent_rights_text">Les données sont utilisées pour le calcul de la présence et des heures supplémentaires, et consultées par les RH et votre responsable. Vous pouvez demander à les consulter ou à les corriger auprès des RH (loi 09-08).</string>
+    <string name="consent_accept">J\'ai lu et j\'accepte</string>
+
+    <string name="permission_later">Plus tard</string>
+    <string name="permission_background_title">Sortie automatique</string>
+    <string name="permission_background_rationale">Pour détecter votre départ du site si vous oubliez de pointer la sortie, autorisez la localisation « Toujours ». Elle n\'est utilisée que pendant que vous êtes présent sur le site.</string>
+    <string name="permission_notifications_title">Notifications</string>
+    <string name="permission_notifications_rationale">Une notification s\'affiche pendant la vérification de votre départ, pour que vous sachiez quand la position est lue.</string>
+
+    <string name="auto_exit_channel">Sortie automatique</string>
+    <string name="auto_exit_notification_title">Vérification du départ</string>
+    <string name="auto_exit_notification_text">Votre position est vérifiée pendant quelques minutes.</string>
+</resources>
