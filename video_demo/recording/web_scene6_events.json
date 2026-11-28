@@ -1,0 +1,62 @@
+{
+ "beats": {
+  "w20": 0.0,
+  "w21": 15.0,
+  "w22": 25.0,
+  "w23": 34.0,
+  "w24": 45.0
+ },
+ "total": 55.0,
+ "events": [
+  {
+   "t": 1.7,
+   "event": "open_emp002"
+  },
+  {
+   "t": 4.69,
+   "event": "correct"
+  },
+  {
+   "t": 10.74,
+   "event": "save_correction"
+  },
+  {
+   "t": 14.06,
+   "event": "after_correction",
+   "texts": "EMP-002 — Bennani Salma\nJournée du 23/11/2026\nValide\nAgence Casablanca\nCORRIGER\nEntrée prévue\n\n09:00\n\nEntrée réelle\n\n08:58\n\nSortie prévue\n\n17:00\n\nSortie réelle\n\n17:00\n\nRetard\n\n0h00\n\nDépart anticipé\n\n0h00\n\nBrut\n\n8h02\n\nPause\n\n0h30\n\nNet\n\n7h32\n\nNormal\n\n7h30\n\nSurplus\n\n0h02\n\nHS candidates\n\n0h00\n\nHS retenues\n\n—\n\nAnomalies\nSortie manquante\nRésolue\nPointages\nType\tBrut\tRetenu\tSource\tDistance\tAnomalies\nEntrée\t23/11 08:58\t23/11 08:58\tManuel\t20 m (±8 m)\t\nSortie\t23/11 17:00\t\nNeutralisé\n\tCorrection RH\t\t\nSortie\t23/11 17:00\t23/11 17:00\tCorrection RH\t\t\n+\n−\n Leaflet | © OpenStreetMap\nCorrections\n\nAjouter un pointage manquant\n\n23/11 17:00\n\nCorrection annulée\nKhadija Zahraoui · 28/11 01:13 · Oubli de pointage, sortie confirmée par le chef d'agence\n\nAjouter un pointage manquant\n\n23/11 17:00\n\nANNULER LA CORRECTION\nKhadija Zahraoui · 28/11 01:23 · Oubli de pointage, sortie confirmée par le chef d'agence\nJournal"
+  },
+  {
+   "t": 16.81,
+   "event": "punches"
+  },
+  {
+   "t": 21.17,
+   "event": "map"
+  },
+  {
+   "t": 32.47,
+   "event": "filter_site"
+  },
+  {
+   "t": 36.58,
+   "event": "filter_emp"
+  },
+  {
+   "t": 38.06,
+   "event": "exports"
+  },
+  {
+   "t": 42.07,
+   "event": "downloaded",
+   "file": "export_mensuel_novembre.pdf"
+  },
+  {
+   "t": 42.15,
+   "event": "pdf_open"
+  },
+  {
+   "t": 46.92,
+   "event": "dashboard"
+  }
+ ]
+}

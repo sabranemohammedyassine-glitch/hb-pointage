@@ -1,0 +1,106 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Lato,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99101828,0,0,0,0,100,100,0,0,4,10,0,2,80,80,34,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:01.90,Sub,,0,0,0,,Pointage et Présence :
+Dialogue: 0,0:00:01.95,0:00:05.84,Sub,,0,0,0,,la solution de gestion des temps de H-B\NPREMIUM COPRO.
+Dialogue: 0,0:00:07.35,0:00:11.79,Sub,,0,0,0,,Dans un environnement professionnel multi-\Nsites, le suivi des présences représente
+Dialogue: 0,0:00:11.84,0:00:12.76,Sub,,0,0,0,,un véritable défi.
+Dialogue: 0,0:00:15.35,0:00:19.92,Sub,,0,0,0,,Cette solution permet de digitaliser le\Npointage, de centraliser les données et
+Dialogue: 0,0:00:19.97,0:00:24.37,Sub,,0,0,0,,d'automatiser le calcul des temps de\Ntravail grâce à la géolocalisation GPS.
+Dialogue: 0,0:00:25.85,0:00:27.45,Sub,,0,0,0,,Elle réunit trois briques :
+Dialogue: 0,0:00:27.50,0:00:32.33,Sub,,0,0,0,,une application Android pour les employés,\Nune plateforme web pour les RH, et un
+Dialogue: 0,0:00:32.38,0:00:34.16,Sub,,0,0,0,,moteur de calcul configurable.
+Dialogue: 0,0:00:35.35,0:00:39.62,Sub,,820,0,0,,Commençons du côté de l'employé, qui ouvre\Nl'application Pointage sur son téléphone
+Dialogue: 0,0:00:39.67,0:00:40.04,Sub,,820,0,0,,Android.
+Dialogue: 0,0:00:41.35,0:00:46.35,Sub,,820,0,0,,Il se connecte avec son matricule et un\Ncode PIN personnel, fournis par les RH :
+Dialogue: 0,0:00:46.40,0:00:49.00,Sub,,820,0,0,,l'accès reste simple, même sur le terrain.
+Dialogue: 0,0:00:52.35,0:00:56.45,Sub,,820,0,0,,À la première connexion, l'application\Nexplique clairement quelles données sont
+Dialogue: 0,0:00:56.50,0:00:58.71,Sub,,820,0,0,,enregistrées, et quand la position est\Nlue.
+Dialogue: 0,0:01:01.35,0:01:03.40,Sub,,820,0,0,,L'employé autorise la localisation :
+Dialogue: 0,0:01:03.45,0:01:07.53,Sub,,820,0,0,,elle est indispensable pour vérifier qu'il\Nse trouve bien sur son site.
+Dialogue: 0,0:01:10.35,0:01:15.21,Sub,,820,0,0,,L'accueil affiche son site d'affectation,\Nle Siège de Rabat, avec une zone de
+Dialogue: 0,0:01:15.26,0:01:16.73,Sub,,820,0,0,,pointage de cent mètres.
+Dialogue: 0,0:01:16.78,0:01:18.01,Sub,,820,0,0,,Nous sommes samedi :
+Dialogue: 0,0:01:18.06,0:01:20.43,Sub,,820,0,0,,son planning indique un jour de repos.
+Dialogue: 0,0:01:24.35,0:01:26.36,Sub,,820,0,0,,Il appuie sur « Pointer l'entrée ».
+Dialogue: 0,0:01:26.41,0:01:30.95,Sub,,820,0,0,,Le téléphone détermine sa position par\Ngéolocalisation et l'envoie au serveur,
+Dialogue: 0,0:01:31.00,0:01:33.42,Sub,,820,0,0,,qui contrôle lui-même la distance au site.
+Dialogue: 0,0:01:34.35,0:01:38.45,Sub,,820,0,0,,Le serveur confirme l'entrée au Siège de\NRabat, à zéro mètre du site :
+Dialogue: 0,0:01:38.50,0:01:40.23,Sub,,820,0,0,,le statut passe à « Présent ».
+Dialogue: 0,0:01:42.35,0:01:47.07,Sub,,820,0,0,,L'onglet Historique retrace ses pointages\Ndes sept derniers jours, et l'onglet
+Dialogue: 0,0:01:47.12,0:01:48.96,Sub,,820,0,0,,Planning, ses horaires à venir.
+Dialogue: 0,0:01:52.35,0:01:54.90,Sub,,820,0,0,,Il pointe ensuite sa sortie de la même\Nmanière :
+Dialogue: 0,0:01:54.95,0:01:58.05,Sub,,820,0,0,,la sortie est enregistrée, et le statut\Ndevient « Sorti ».
+Dialogue: 0,0:02:00.35,0:02:02.03,Sub,,0,0,0,,Passons à la plateforme web.
+Dialogue: 0,0:02:02.08,0:02:06.42,Sub,,0,0,0,,La responsable RH s'identifie avec son\Nadresse e-mail professionnelle ;
+Dialogue: 0,0:02:06.47,0:02:09.14,Sub,,0,0,0,,chacun ne voit que ce que son rôle\Nautorise.
+Dialogue: 0,0:02:13.35,0:02:17.88,Sub,,0,0,0,,Le tableau de bord présente la situation\Ndu jour, actualisée chaque minute :
+Dialogue: 0,0:02:17.93,0:02:22.63,Sub,,0,0,0,,employés attendus, présents, sortis, en\Nretard, absents, ou pas encore arrivés.
+Dialogue: 0,0:02:22.68,0:02:27.09,Sub,,0,0,0,,Le pointage effectué à l'instant sur le\Ntéléphone y est déjà comptabilisé.
+Dialogue: 0,0:02:33.35,0:02:37.63,Sub,,0,0,0,,Les journées en anomalie sont signalées\Ndirectement, pour être traitées sans
+Dialogue: 0,0:02:37.68,0:02:38.14,Sub,,0,0,0,,attendre.
+Dialogue: 0,0:02:42.35,0:02:47.38,Sub,,0,0,0,,Sur la période choisie, ici le mois de\Nnovembre, il totalise les heures normales,
+Dialogue: 0,0:02:47.43,0:02:52.34,Sub,,0,0,0,,les heures supplémentaires, les retards,\Nles départs anticipés et les absences.
+Dialogue: 0,0:02:56.35,0:03:01.62,Sub,,0,0,0,,Un filtre par site permet de suivre chaque\Nagence, dépôt, chantier ou résidence,
+Dialogue: 0,0:03:01.67,0:03:04.21,Sub,,0,0,0,,depuis une seule interface centralisée.
+Dialogue: 0,0:03:10.35,0:03:12.89,Sub,,0,0,0,,La gestion du personnel est centralisée :
+Dialogue: 0,0:03:12.94,0:03:17.68,Sub,,0,0,0,,voici la liste des employés, avec leur\Nmatricule, leur fonction et leur site
+Dialogue: 0,0:03:17.73,0:03:18.31,Sub,,0,0,0,,principal.
+Dialogue: 0,0:03:20.35,0:03:24.55,Sub,,0,0,0,,La fiche d'un employé regroupe ses\Ninformations, ses affectations, dont
+Dialogue: 0,0:03:24.60,0:03:27.37,Sub,,0,0,0,,l'historique est conservé, et son accès\Nmobile.
+Dialogue: 0,0:03:30.35,0:03:32.69,Sub,,0,0,0,,Chaque site est défini sur une carte :
+Dialogue: 0,0:03:32.74,0:03:37.21,Sub,,0,0,0,,son centre, son rayon de pointage\Nautorisé, et la règle à appliquer à un
+Dialogue: 0,0:03:37.26,0:03:38.40,Sub,,0,0,0,,pointage hors zone.
+Dialogue: 0,0:03:41.35,0:03:45.35,Sub,,0,0,0,,Les plannings décrivent les horaires de\Nchaque jour, avec la pause et les
+Dialogue: 0,0:03:45.40,0:03:47.23,Sub,,0,0,0,,tolérances de retard et de départ.
+Dialogue: 0,0:03:50.35,0:03:55.54,Sub,,0,0,0,,L'aperçu montre, jour par jour, le\Nplanning réellement appliqué à un employé.
+Dialogue: 0,0:04:00.35,0:04:01.88,Sub,,0,0,0,,Voici le cœur du système :
+Dialogue: 0,0:04:01.93,0:04:03.10,Sub,,0,0,0,,le moteur de calcul.
+Dialogue: 0,0:04:03.15,0:04:08.22,Sub,,0,0,0,,Ses paramètres se règlent dans les règles\Nde calcul, et chaque modification crée une
+Dialogue: 0,0:04:08.27,0:04:09.26,Sub,,0,0,0,,nouvelle version.
+Dialogue: 0,0:04:13.35,0:04:17.61,Sub,,0,0,0,,Chaque journée de chaque employé est\Ncalculée à partir des pointages, du
+Dialogue: 0,0:04:17.66,0:04:18.99,Sub,,0,0,0,,planning et des règles.
+Dialogue: 0,0:04:21.35,0:04:22.57,Sub,,0,0,0,,Une journée normale :
+Dialogue: 0,0:04:22.62,0:04:26.07,Sub,,0,0,0,,entrée et sortie dans les horaires, la\Njournée est valide.
+Dialogue: 0,0:04:28.35,0:04:33.05,Sub,,0,0,0,,Le mardi vingt-quatre novembre, cet\Nemployé arrive à huit heures quarante-deux
+Dialogue: 0,0:04:33.10,0:04:35.60,Sub,,0,0,0,,pour un début prévu à huit heures trente :
+Dialogue: 0,0:04:35.65,0:04:38.16,Sub,,0,0,0,,le moteur calcule douze minutes de retard.
+Dialogue: 0,0:04:38.21,0:04:40.65,Sub,,0,0,0,,Il part à dix-sept heures quarante-huit :
+Dialogue: 0,0:04:40.70,0:04:45.09,Sub,,0,0,0,,après la pause, le surplus devient des\Nheures supplémentaires, soumises à
+Dialogue: 0,0:04:45.14,0:04:45.76,Sub,,0,0,0,,validation.
+Dialogue: 0,0:04:49.35,0:04:50.73,Sub,,0,0,0,,Ici, un départ anticipé :
+Dialogue: 0,0:04:50.78,0:04:54.87,Sub,,0,0,0,,le magasinier du dépôt est parti à\Nquatorze heures cinquante, au lieu de
+Dialogue: 0,0:04:54.92,0:04:56.07,Sub,,0,0,0,,quinze heures trente.
+Dialogue: 0,0:04:58.35,0:05:00.81,Sub,,0,0,0,,Lundi, une sortie n'a jamais été pointée :
+Dialogue: 0,0:05:00.86,0:05:05.06,Sub,,0,0,0,,la journée passe en « Sortie manquante »\Net attend une vérification RH.
+Dialogue: 0,0:05:06.35,0:05:10.69,Sub,,0,0,0,,Quand une journée reste ouverte trop\Nlongtemps, la clôture de sécurité la ferme
+Dialogue: 0,0:05:10.74,0:05:14.52,Sub,,0,0,0,,automatiquement à l'heure de fin prévue,\Net l'envoie en vérification.
+Dialogue: 0,0:05:16.35,0:05:21.50,Sub,,0,0,0,,Un pointage à quatre cent cinquante mètres\Ndu site est accepté, mais signalé « Hors
+Dialogue: 0,0:05:21.55,0:05:21.94,Sub,,0,0,0,,zone ».
+Dialogue: 0,0:05:23.35,0:05:27.00,Sub,,0,0,0,,Pour le gardien de nuit, le poste de\Nvingt-deux heures à six heures reste
+Dialogue: 0,0:05:27.05,0:05:29.23,Sub,,0,0,0,,rattaché à une seule journée, malgré\Nminuit.
+Dialogue: 0,0:05:30.35,0:05:34.64,Sub,,0,0,0,,Pour traiter l'anomalie, les RH corrigent\Nla journée en ajoutant la sortie
+Dialogue: 0,0:05:34.69,0:05:35.23,Sub,,0,0,0,,manquante.
+Dialogue: 0,0:05:35.28,0:05:39.22,Sub,,0,0,0,,Le motif est obligatoire, et tout est\Ntracé dans le journal d'audit.
+Dialogue: 0,0:05:45.35,0:05:50.15,Sub,,0,0,0,,Les pointages bruts restent consultables,\Nen tableau ou sur une carte, avec la
+Dialogue: 0,0:05:50.20,0:05:52.88,Sub,,0,0,0,,distance et la précision de chaque\Nposition.
+Dialogue: 0,0:05:55.35,0:06:00.61,Sub,,0,0,0,,Les journées se filtrent par employé, par\Nsite et par période, pour un suivi précis.
+Dialogue: 0,0:06:04.35,0:06:09.26,Sub,,0,0,0,,Le module d'exports produit un rapport\Njournalier ou mensuel, en Excel, en PDF ou
+Dialogue: 0,0:06:09.31,0:06:11.34,Sub,,0,0,0,,en CSV, selon les filtres choisis.
+Dialogue: 0,0:06:15.35,0:06:20.51,Sub,,0,0,0,,Les RH disposent ainsi de données fiables\Npour la paie, le suivi administratif et la
+Dialogue: 0,0:06:20.56,0:06:21.63,Sub,,0,0,0,,prise de décision.
+Dialogue: 0,0:06:25.35,0:06:30.12,Sub,,0,0,0,,Du téléphone de l'employé jusqu'au rapport\Nmensuel, toute la chaîne est couverte.
+Dialogue: 0,0:06:32.85,0:06:37.66,Sub,,0,0,0,,Grâce à cette solution, H-B PREMIUM COPRO\Ndispose d'un système centralisé permettant
+Dialogue: 0,0:06:37.71,0:06:42.40,Sub,,0,0,0,,d'améliorer la fiabilité du pointage, de\Nsimplifier le suivi des collaborateurs et
+Dialogue: 0,0:06:42.45,0:06:45.99,Sub,,0,0,0,,d'automatiser le traitement des présences\Nsur plusieurs sites.
+Dialogue: 0,0:06:50.35,0:06:51.82,Sub,,0,0,0,,Pointage et Présence.
+Dialogue: 0,0:06:51.87,0:06:56.73,Sub,,0,0,0,,Une gestion intelligente, centralisée et\Ngéolocalisée des présences.

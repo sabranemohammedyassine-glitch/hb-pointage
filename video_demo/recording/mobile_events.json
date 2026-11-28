@@ -1,0 +1,156 @@
+{
+ "beats": {
+  "m1": 0.0,
+  "m2": 7.0,
+  "m3": 18.0,
+  "m4": 27.0,
+  "m5": 36.0,
+  "m6": 50.0,
+  "m7": 60.0,
+  "m8": 68.0,
+  "m9": 78.0
+ },
+ "total": 85.0,
+ "events": [
+  {
+   "t": -1.5,
+   "event": "sync_tap",
+   "xy": [
+    540,
+    1000
+   ]
+  },
+  {
+   "t": 0.65,
+   "event": "open_app_drawer"
+  },
+  {
+   "t": 3.46,
+   "event": "search_app"
+  },
+  {
+   "t": 3.52,
+   "event": "tap_app_icon"
+  },
+  {
+   "t": 9.25,
+   "event": "tap_matricule"
+  },
+  {
+   "t": 13.46,
+   "event": "tap_pin"
+  },
+  {
+   "t": 15.2,
+   "event": "hide_keyboard"
+  },
+  {
+   "t": 17.45,
+   "event": "tap_login"
+  },
+  {
+   "t": 24.36,
+   "event": "accept_consent"
+  },
+  {
+   "t": 29.48,
+   "event": "tap_allow"
+  },
+  {
+   "t": 34.63,
+   "event": "grant_while_in_use"
+  },
+  {
+   "t": 36.93,
+   "event": "auto_exit_later"
+  },
+  {
+   "t": 39.36,
+   "event": "notifications_later"
+  },
+  {
+   "t": 44.03,
+   "event": "home_visible",
+   "texts": [
+    "Bonjour Hassan El Amrani",
+    "Non pointé",
+    "Horaire prévu",
+    "Repos",
+    "Aujourd'hui, 2026-11-28",
+    "Siège Rabat",
+    "Rabat",
+    "Zone de pointage : 100 m",
+    "Dernier pointage : Sortie à 16:32",
+    "Pointer l'entrée",
+    "Pointer la sortie",
+    "Pointage",
+    "Accueil",
+    "Historique",
+    "Planning"
+   ]
+  },
+  {
+   "t": 51.26,
+   "event": "tap_punch_in"
+  },
+  {
+   "t": 63.75,
+   "event": "after_punch_in",
+   "texts": [
+    "Bonjour Hassan El Amrani",
+    "Présent",
+    "Horaire prévu",
+    "Repos",
+    "Aujourd'hui, 2026-11-28",
+    "Siège Rabat",
+    "Rabat",
+    "Zone de pointage : 100 m",
+    "Dernier pointage : Entrée à 00:55",
+    "Pointer l'entrée",
+    "Pointer la sortie",
+    "Pointage",
+    "Accueil",
+    "Historique",
+    "Planning"
+   ]
+  },
+  {
+   "t": 68.46,
+   "event": "tab_history"
+  },
+  {
+   "t": 73.25,
+   "event": "tab_planning"
+  },
+  {
+   "t": 78.25,
+   "event": "tab_home"
+  },
+  {
+   "t": 80.75,
+   "event": "tap_punch_out"
+  },
+  {
+   "t": 85.22,
+   "event": "after_punch_out",
+   "texts": [
+    "Bonjour Hassan El Amrani",
+    "Présent",
+    "Horaire prévu",
+    "Repos",
+    "Aujourd'hui, 2026-11-28",
+    "Siège Rabat",
+    "Rabat",
+    "Zone de pointage : 100 m",
+    "Dernier pointage : Entrée à 00:55",
+    "Pointer l'entrée",
+    "Pointer la sortie",
+    "Localisation en cours…",
+    "Pointage",
+    "Accueil",
+    "Historique",
+    "Planning"
+   ]
+  }
+ ]
+}

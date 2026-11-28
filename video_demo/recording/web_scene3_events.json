@@ -1,0 +1,41 @@
+{
+ "beats": {
+  "w1": 0.0,
+  "w2": 13.0,
+  "w3": 33.0,
+  "w4": 42.0,
+  "w5": 56.0
+ },
+ "total": 70.0,
+ "events": [
+  {
+   "t": 2.36,
+   "event": "click_email"
+  },
+  {
+   "t": 5.63,
+   "event": "click_password"
+  },
+  {
+   "t": 9.38,
+   "event": "login"
+  },
+  {
+   "t": 28.81,
+   "event": "tiles",
+   "texts": "Tableau de bord\nSite\n​\nSite\nÉquipe\n​\nÉquipe\nService\n​\nService\nEmployé\nEmployé\nDu\nDu\nAu\nAu\nEFFACER LES FILTRES\n\nKhadija Zahraoui · Aujourd'hui, 28/11/2026 · Mis à jour à 01:19 · actualisation chaque minute\n\n4\n\nAttendus\n\n0\n\nPrésents\n\n1\n\nSortis\n\n0\n\nEn retard\n\n0\n\nAbsents\n\n0\n\nPas encore arrivés\n\n0\n\nEn anomalie\n\n0\n\nAbsences justifiées\n\nJournées en anomalie à traiter\nVOIR TOUTE LA FILE\n26/11/2026 · EMP-001 — El Amrani Hassan\n\nHors zone\n\n25/11/2026 · EMP-007 — Lahlou Sara\n\nSortie auto incertaine\nJournée non clôturée\n\n25/11/2026 · EMP-011 — Fassi Nadia\n\nSans planning\n\n24/11/2026 · EMP-011 — Fassi Nadia"
+  },
+  {
+   "t": 58.55,
+   "event": "open_site_filter"
+  },
+  {
+   "t": 59.95,
+   "event": "site_siege"
+  },
+  {
+   "t": 65.09,
+   "event": "site_sale"
+  }
+ ]
+}

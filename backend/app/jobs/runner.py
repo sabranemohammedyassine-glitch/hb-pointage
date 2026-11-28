@@ -14,6 +14,7 @@ import logging
 
 from apscheduler.schedulers.blocking import BlockingScheduler
 
+import app.models  # noqa: F401  (registers every table, e.g. `device` for punch.device_id)
 from app.core.config import get_settings
 from app.core.context import configure_logging
 from app.core.db import SessionLocal

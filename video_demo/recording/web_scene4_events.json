@@ -1,0 +1,36 @@
+{
+ "beats": {
+  "w6": 0.0,
+  "w7": 10.0,
+  "w8": 20.0,
+  "w9": 31.0,
+  "w10": 40.0
+ },
+ "total": 50.0,
+ "events": [
+  {
+   "t": 1.82,
+   "event": "employees"
+  },
+  {
+   "t": 11.75,
+   "event": "employee_detail"
+  },
+  {
+   "t": 21.53,
+   "event": "sites"
+  },
+  {
+   "t": 23.45,
+   "event": "site_detail"
+  },
+  {
+   "t": 32.66,
+   "event": "schedules"
+  },
+  {
+   "t": 41.24,
+   "event": "preview"
+  }
+ ]
+}

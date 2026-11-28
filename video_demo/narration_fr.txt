@@ -1,128 +1,160 @@
 NARRATION — Pointage & Présence — H-B PREMIUM COPRO
 Vidéo de démonstration — 7 min 00 s — français
-Débit visé : environ 140 mots/minute, avec des silences pendant les actions à l'écran.
-Chaque bloc [hh:mm:ss] correspond à un segment de sous-titre et à une plage du storyboard.
+Voix de synthèse locale (Piper, fr_FR-siwis-medium). Chaque réplique commence 0.35 s après le début de son plan ; [début – fin de la voix].
 
-======================================================================
-SCÈNE 1 — INTRODUCTION (00:00 – 00:35)
-======================================================================
+==========================================================================
+SCÈNE 1 — INTRODUCTION (00:00.0 – 00:35.0)
+==========================================================================
 
-[00:00:03] Pointage et Présence : la solution de gestion des temps de H-B PREMIUM COPRO.
+[00:00.3 – 00:05.9]  (i1)
+Pointage et Présence : la solution de gestion des temps de H-B PREMIUM COPRO.
 
-[00:00:09] Dans un environnement professionnel multi-sites, le suivi des présences représente un véritable défi.
+[00:07.3 – 00:12.8]  (i2)
+Dans un environnement professionnel multi-sites, le suivi des présences représente un véritable défi.
 
-[00:00:16] Cette solution permet de digitaliser le pointage, de centraliser les données et d'automatiser le calcul des temps de travail grâce à la géolocalisation GPS.
+[00:15.3 – 00:24.4]  (i3)
+Cette solution permet de digitaliser le pointage, de centraliser les données et d'automatiser le calcul des temps de travail grâce à la géolocalisation GPS.
 
-[00:00:26] Elle réunit trois briques : une application Android pour les employés, une plateforme web pour les RH, et un moteur de calcul configurable.
+[00:25.9 – 00:34.2]  (i4)
+Elle réunit trois briques : une application Android pour les employés, une plateforme web pour les RH, et un moteur de calcul configurable.
 
-======================================================================
-SCÈNE 2 — L'EXPÉRIENCE EMPLOYÉ SUR MOBILE (00:35 – 02:00)
-======================================================================
+==========================================================================
+SCÈNE 2 — APPLICATION MOBILE — L'EMPLOYÉ (00:35.0 – 02:00.0)
+==========================================================================
 
-[00:00:36] Commençons du côté de l'employé. Il ouvre l'application Pointage sur son téléphone Android.
+[00:35.4 – 00:40.1]  (m1)
+Commençons du côté de l'employé, qui ouvre l'application Pointage sur son téléphone Android.
 
-[00:00:43] Il se connecte avec son matricule et un code PIN personnel, fournis par les RH. Pas de mot de passe compliqué : l'accès est simple, même sur le terrain.
+[00:41.4 – 00:49.1]  (m2)
+Il se connecte avec son matricule et un code PIN personnel, fournis par les RH : l'accès reste simple, même sur le terrain.
 
-[00:00:54] À la première connexion, l'application présente clairement les données collectées : la position n'est lue qu'au moment du pointage, jamais en continu.
+[00:52.4 – 00:58.8]  (m3)
+À la première connexion, l'application explique clairement quelles données sont enregistrées, et quand la position est lue.
 
-[00:01:03] L'employé autorise ensuite la localisation. Cette autorisation est indispensable pour vérifier qu'il se trouve bien sur son site.
+[01:01.4 – 01:07.6]  (m4)
+L'employé autorise la localisation : elle est indispensable pour vérifier qu'il se trouve bien sur son site.
 
-[00:01:11] L'écran d'accueil affiche son site d'affectation du jour, ici le Siège de Rabat, son horaire prévu, la zone de pointage autorisée de cent mètres, et son statut : non pointé.
+[01:10.3 – 01:20.5]  (m5)
+L'accueil affiche son site d'affectation, le Siège de Rabat, avec une zone de pointage de cent mètres. Nous sommes samedi : son planning indique un jour de repos.
 
-[00:01:24] Il appuie sur « Pointer l'entrée ». Le téléphone obtient sa position GPS, puis l'envoie au serveur, qui contrôle lui-même la distance au site.
+[01:24.3 – 01:33.5]  (m6)
+Il appuie sur « Pointer l'entrée ». Le téléphone détermine sa position par géolocalisation et l'envoie au serveur, qui contrôle lui-même la distance au site.
 
-[00:01:34] Le pointage est confirmé : l'heure, le site et la distance mesurée s'affichent. Le statut passe à « Présent ».
+[01:34.3 – 01:40.3]  (m7)
+Le serveur confirme l'entrée au Siège de Rabat, à zéro mètre du site : le statut passe à « Présent ».
 
-[00:01:42] Dans l'onglet Historique, l'employé retrouve ses pointages des sept derniers jours, avec leur statut. L'onglet Planning lui montre ses horaires des deux prochaines semaines.
+[01:42.3 – 01:49.0]  (m8)
+L'onglet Historique retrace ses pointages des sept derniers jours, et l'onglet Planning, ses horaires à venir.
 
-[00:01:52] En fin de journée, il pointe sa sortie de la même manière. Son statut devient « Sorti ».
+[01:52.3 – 01:58.1]  (m9)
+Il pointe ensuite sa sortie de la même manière : la sortie est enregistrée, et le statut devient « Sorti ».
 
-======================================================================
-SCÈNE 3 — LE TABLEAU DE BORD RH (02:00 – 03:10)
-======================================================================
+==========================================================================
+SCÈNE 3 — PLATEFORME WEB — TABLEAU DE BORD RH (02:00.0 – 03:10.0)
+==========================================================================
 
-[00:02:01] Passons maintenant à la plateforme web, utilisée par les ressources humaines et les managers.
+[02:00.3 – 02:09.2]  (w1)
+Passons à la plateforme web. La responsable RH s'identifie avec son adresse e-mail professionnelle ; chacun ne voit que ce que son rôle autorise.
 
-[00:02:07] La responsable RH se connecte avec son adresse e-mail professionnelle. Chaque utilisateur ne voit que ce que son rôle autorise.
+[02:13.3 – 02:27.1]  (w2)
+Le tableau de bord présente la situation du jour, actualisée chaque minute : employés attendus, présents, sortis, en retard, absents, ou pas encore arrivés. Le pointage effectué à l'instant sur le téléphone y est déjà comptabilisé.
 
-[00:02:16] Le tableau de bord présente la situation du jour en temps réel, actualisée chaque minute.
+[02:33.3 – 02:38.2]  (w3)
+Les journées en anomalie sont signalées directement, pour être traitées sans attendre.
 
-[00:02:22] Les indicateurs montrent les employés attendus, présents, sortis, en retard, absents, ou pas encore arrivés.
+[02:42.3 – 02:52.4]  (w4)
+Sur la période choisie, ici le mois de novembre, il totalise les heures normales, les heures supplémentaires, les retards, les départs anticipés et les absences.
 
-[00:02:31] Le pointage que nous venons d'effectuer sur le téléphone apparaît déjà parmi les présents.
+[02:56.3 – 03:04.3]  (w5)
+Un filtre par site permet de suivre chaque agence, dépôt, chantier ou résidence, depuis une seule interface centralisée.
 
-[00:02:38] Les journées en anomalie sont signalées directement, pour que les RH puissent les traiter sans attendre.
+==========================================================================
+SCÈNE 4 — EMPLOYÉS, SITES ET PLANNINGS (03:10.0 – 04:00.0)
+==========================================================================
 
-[00:02:45] Sur une période choisie, ici le mois d'août, le tableau de bord totalise les heures normales, les heures supplémentaires, les retards, les départs anticipés et les absences.
+[03:10.3 – 03:18.4]  (w6)
+La gestion du personnel est centralisée : voici la liste des employés, avec leur matricule, leur fonction et leur site principal.
 
-[00:02:56] Un filtre par site permet de comparer les agences, les dépôts, les chantiers et les résidences, depuis une seule interface centralisée.
+[03:20.3 – 03:27.4]  (w7)
+La fiche d'un employé regroupe ses informations, ses affectations, dont l'historique est conservé, et son accès mobile.
 
-======================================================================
-SCÈNE 4 — EMPLOYÉS, SITES ET PLANNINGS (03:10 – 04:00)
-======================================================================
+[03:30.3 – 03:38.4]  (w8)
+Chaque site est défini sur une carte : son centre, son rayon de pointage autorisé, et la règle à appliquer à un pointage hors zone.
 
-[00:03:11] La gestion du personnel est entièrement centralisée. Voici la liste des employés, avec leur matricule, leur fonction et leur site principal.
+[03:41.3 – 03:47.3]  (w9)
+Les plannings décrivent les horaires de chaque jour, avec la pause et les tolérances de retard et de départ.
 
-[00:03:20] La fiche d'un employé regroupe ses informations, ses affectations et son accès mobile. L'historique des affectations est conservé.
+[03:50.3 – 03:55.6]  (w10)
+L'aperçu montre, jour par jour, le planning réellement appliqué à un employé.
 
-[00:03:29] Chaque site est défini sur une carte : son centre et son rayon de pointage autorisé. On choisit aussi la règle à appliquer à un pointage hors zone.
+==========================================================================
+SCÈNE 5 — JOURNÉES DE PRÉSENCE ET MOTEUR DE CALCUL (04:00.0 – 05:30.0)
+==========================================================================
 
-[00:03:39] Les plannings décrivent les horaires : fixes, variables, en rotation d'équipes, ou propres à un site, avec leurs pauses et leurs tolérances.
+[04:00.3 – 04:09.3]  (w11)
+Voici le cœur du système : le moteur de calcul. Ses paramètres se règlent dans les règles de calcul, et chaque modification crée une nouvelle version.
 
-[00:03:49] L'aperçu montre, jour par jour, le planning réellement appliqué à un employé.
+[04:13.3 – 04:19.0]  (w12)
+Chaque journée de chaque employé est calculée à partir des pointages, du planning et des règles.
 
-======================================================================
-SCÈNE 5 — JOURNÉES DE PRÉSENCE ET MOTEUR DE CALCUL (04:00 – 05:30)
-======================================================================
+[04:21.4 – 04:26.1]  (w13)
+Une journée normale : entrée et sortie dans les horaires, la journée est valide.
 
-[00:04:01] Voici le cœur du système : le moteur de calcul. Ses paramètres se règlent dans les règles de calcul, et chaque modification crée une nouvelle version.
+[04:28.4 – 04:45.8]  (w14)
+Le mardi vingt-quatre novembre, cet employé arrive à huit heures quarante-deux pour un début prévu à huit heures trente : le moteur calcule douze minutes de retard. Il part à dix-sept heures quarante-huit : après la pause, le surplus devient des heures supplémentaires, soumises à validation.
 
-[00:04:12] Dans les journées de présence, chaque jour de chaque employé est calculé à partir des pointages, du planning et des règles.
+[04:49.4 – 04:56.1]  (w15)
+Ici, un départ anticipé : le magasinier du dépôt est parti à quatorze heures cinquante, au lieu de quinze heures trente.
 
-[00:04:20] Prenons une journée normale : entrée et sortie dans les horaires, la journée est valide.
+[04:58.4 – 05:05.1]  (w16)
+Lundi, une sortie n'a jamais été pointée : la journée passe en « Sortie manquante » et attend une vérification RH.
 
-[00:04:27] Le onze août, cet employé arrive à huit heures quarante-deux pour un début prévu à huit heures trente : le moteur calcule douze minutes de retard.
+[05:06.4 – 05:14.6]  (w17)
+Quand une journée reste ouverte trop longtemps, la clôture de sécurité la ferme automatiquement à l'heure de fin prévue, et l'envoie en vérification.
 
-[00:04:37] Il est resté jusqu'à dix-sept heures quarante-huit. Après déduction de la pause, le temps net dépasse la durée prévue : le surplus devient des heures supplémentaires, soumises à validation.
+[05:16.4 – 05:22.0]  (w18)
+Un pointage à quatre cent cinquante mètres du site est accepté, mais signalé « Hors zone ».
 
-[00:04:50] Ici, un départ anticipé : l'employé du dépôt est parti à quatorze heures cinquante, au lieu de quinze heures trente.
+[05:23.4 – 05:29.3]  (w19)
+Pour le gardien de nuit, le poste de vingt-deux heures à six heures reste rattaché à une seule journée, malgré minuit.
 
-[00:04:59] Le dix-neuf août, une sortie n'a jamais été pointée. La journée passe en anomalie « Sortie manquante » et attend une vérification RH.
+==========================================================================
+SCÈNE 6 — CORRECTIONS, RAPPORTS ET EXPORTS (05:30.0 – 06:25.0)
+==========================================================================
 
-[00:05:07] Quand une journée reste ouverte trop longtemps, la clôture de sécurité la ferme automatiquement à l'heure de fin prévue, et l'envoie en vérification.
+[05:30.4 – 05:39.3]  (w20)
+Pour traiter l'anomalie, les RH corrigent la journée en ajoutant la sortie manquante. Le motif est obligatoire, et tout est tracé dans le journal d'audit.
 
-[00:05:16] Un pointage hors de la zone autorisée est accepté avec une anomalie, ou refusé selon la règle du site.
+[05:45.4 – 05:52.9]  (w21)
+Les pointages bruts restent consultables, en tableau ou sur une carte, avec la distance et la précision de chaque position.
 
-[00:05:22] Enfin, pour les gardiens de nuit, un poste de vingt-deux heures à six heures est rattaché à une seule journée, malgré le passage de minuit.
+[05:55.4 – 06:00.7]  (w22)
+Les journées se filtrent par employé, par site et par période, pour un suivi précis.
 
-======================================================================
-SCÈNE 6 — RAPPORTS ET OPÉRATIONS RH (05:30 – 06:25)
-======================================================================
+[06:04.4 – 06:11.4]  (w23)
+Le module d'exports produit un rapport journalier ou mensuel, en Excel, en PDF ou en CSV, selon les filtres choisis.
 
-[00:05:31] Pour traiter une anomalie, les RH ouvrent la journée et la corrigent, par exemple en ajoutant la sortie manquante. Le motif est obligatoire, et tout est tracé dans le journal d'audit.
+[06:15.4 – 06:21.7]  (w24)
+Les RH disposent ainsi de données fiables pour la paie, le suivi administratif et la prise de décision.
 
-[00:05:43] Les pointages bruts restent consultables, sur un tableau ou sur une carte, avec la distance et la précision de chaque position.
+==========================================================================
+SCÈNE 7 — CONCLUSION (06:25.0 – 07:00.0)
+==========================================================================
 
-[00:05:52] Les journées peuvent être filtrées par employé, par site et par période, pour un suivi précis.
+[06:25.4 – 06:30.2]  (c1)
+Du téléphone de l'employé jusqu'au rapport mensuel, toute la chaîne est couverte.
 
-[00:06:00] Le module d'exports produit un rapport journalier ou mensuel, en Excel, en PDF ou en CSV, en respectant les filtres choisis.
+[06:32.9 – 06:46.0]  (c2)
+Grâce à cette solution, H-B PREMIUM COPRO dispose d'un système centralisé permettant d'améliorer la fiabilité du pointage, de simplifier le suivi des collaborateurs et d'automatiser le traitement des présences sur plusieurs sites.
 
-[00:06:10] Les RH disposent ainsi de données fiables pour la paie, le suivi administratif et la prise de décision.
+[06:50.4 – 06:56.8]  (c3)
+Pointage et Présence. Une gestion intelligente, centralisée et géolocalisée des présences.
 
-======================================================================
-SCÈNE 7 — CONCLUSION (06:25 – 07:00)
-======================================================================
-
-[00:06:26] Du téléphone de l'employé jusqu'au rapport mensuel, toute la chaîne est couverte.
-
-[00:06:33] Grâce à cette solution, H-B PREMIUM COPRO dispose d'un système centralisé permettant d'améliorer la fiabilité du pointage, de simplifier le suivi des collaborateurs et d'automatiser le traitement des présences sur plusieurs sites.
-
-[00:06:50] Pointage et Présence. Une gestion intelligente, centralisée et géolocalisée des présences.
-
-======================================================================
+==========================================================================
 NOTES
-======================================================================
-- Les données affichées sont fictives (jeu de démonstration backend/seeds/seed_demo.py).
-- Les chiffres cités en scène 5 (08:42, 12 min, 17:48, 14:50) sont ceux du jeu de démo ;
-  ils seront vérifiés à l'écran avant l'enregistrement de la voix et ajustés si besoin.
-- Aucun mot de passe, PIN ou jeton n'est prononcé ni affiché lisiblement.
+==========================================================================
+- Toutes les personnes, tous les sites et tous les pointages sont fictifs (jeu de démonstration).
+- Les chiffres cités (08:42, 12 min, 17:48, 14:50, 450 m…) sont ceux affichés par l'application
+  pendant l'enregistrement ; le pointage mobile de la scène 2 est un vrai pointage, fait le
+  samedi 28/11/2026 à 00:55 (jour de repos de l'employé), tel que le serveur l'a enregistré.
+- Aucun mot de passe, PIN ou jeton n'est prononcé ni affiché en clair.
